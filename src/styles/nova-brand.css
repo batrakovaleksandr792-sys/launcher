@@ -39,3 +39,9 @@ html, body, #root { background-color: #100e18; }
 .btn.primary, .btn.accent, .primary-btn { box-shadow: 0 5px 18px rgba(139,92,246,.18); }
 :where(button, [role=button], a):focus-visible { outline-color: #c4b5fd; }
 #boot { background: #100e18; }
+
+/* Branded cosmetic feature card; its original install/state commands stay intact. */
+.nova-cosmetics { border-color: rgba(167,139,250,.24); background: linear-gradient(115deg,rgba(124,58,237,.13),transparent 58%),var(--m-surface); }
+.nova-cosmetics .icon-nudge-art { color:#e9ddff; background:linear-gradient(145deg,#6d28d9,#a78bfa); box-shadow:0 5px 18px rgba(124,58,237,.28); }
+.nova-cosmetics .icon-nudge-text b { color:#d8c8ff; }
+.nova-cosmetics .btn.primary { background:var(--m-grad); color:#160e27; }
