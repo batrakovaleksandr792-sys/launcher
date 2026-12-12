@@ -23,6 +23,11 @@
   --m-font-brand: 'Unbounded','Geist',sans-serif;
 }
 body { background: #100e18; }
+html, body, #root { background-color: #100e18; }
+:root:root { color-scheme: dark; }
+/* Recolour stock green/teal surfaces and focus states without changing their actions. */
+:where(.active, .selected, [aria-current='page']) { --m-accent: #a78bfa; }
+::selection { color: #160e27; background: rgba(167,139,250,.42); }
 .window { background:
   radial-gradient(ellipse at 82% -18%, rgba(124,58,237,.14), transparent 46%),
   var(--m-bg); }
