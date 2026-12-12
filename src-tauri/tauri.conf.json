@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "Millida Launcher",
+  "productName": "NOVA Launcher",
   "version": "2.20.0",
   "identifier": "net.millida.launcher",
   "build": {
@@ -14,7 +14,7 @@
     "withGlobalTauri": false,
     "windows": [
       {
-        "title": "Millida Launcher",
+        "title": "NOVA Launcher",
         "width": 1200,
         "height": 760,
         "minWidth": 980,
@@ -185,12 +185,12 @@
       "rpm",
       "appimage"
     ],
-    "publisher": "Millida",
+    "publisher": "NOVA",
     "homepage": "https://millida.net/launcher",
     "copyright": "© 2026 Millida (Roman Babaskin)",
     "category": "Game",
-    "shortDescription": "Лаунчер Minecraft",
-    "longDescription": "Лаунчер Minecraft от Millida: версии от Mojang, загрузчики Fabric, Quilt, Forge и NeoForge, моды и модпаки с Modrinth и CurseForge.",
+    "shortDescription": "NOVA Launcher — лаунчер Minecraft",
+    "longDescription": "NOVA Launcher: версии Minecraft от Mojang, загрузчики Fabric, Quilt, Forge и NeoForge, моды и модпаки с Modrinth и CurseForge.",
     "icon": [
       "icons/icon.icns",
       "icons/icon.ico",

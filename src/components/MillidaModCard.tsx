@@ -8,7 +8,7 @@ import { Icon } from './Icon'
 import { tx, useT } from '../i18n'
 
 /**
- * Карточка мода Millida в выбранной сборке: лаунчер сам подбирает вариант под
+ * Карточка косметики NOVA в выбранной сборке: лаунчер сам подбирает вариант под
  * версию и загрузчик, игроку остаётся одна кнопка.
  */
 export function MillidaModCard({ profile }: { profile: string }) {
@@ -62,12 +62,12 @@ export function MillidaModCard({ profile }: { profile: string }) {
           : state?.reason || t('Под эту сборку мода пока нет')
 
   return (
-    <div className="card icon-nudge">
+    <div className="card icon-nudge nova-cosmetics">
       <span className="icon-nudge-art">
         <Icon id="i-brush" />
       </span>
       <div className="icon-nudge-text">
-        <b>{t('Косметика Millida')}</b>
+        <b>{t('Косметика NOVA')}</b>
         <span className="faint-note">{note}</span>
       </div>
       <div className="icon-nudge-acts">
