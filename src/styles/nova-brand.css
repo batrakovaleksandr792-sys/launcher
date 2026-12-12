@@ -1,0 +1,36 @@
+/* NOVA Launcher visual identity. Kept separate from the original UI styles so upstream UI fixes remain easy to merge. */
+:root:root {
+  --m-bg: #100e18;
+  --m-surface: #191625;
+  --m-surface-2: #211c32;
+  --m-raised: #2a2340;
+  --m-inset: #0c0a12;
+  --m-border: rgba(190, 160, 255, .11);
+  --m-border-strong: rgba(190, 160, 255, .22);
+  --m-fg: #f4efff;
+  --m-fg-muted: rgba(244,239,255,.82);
+  --m-fg-subtle: rgba(221,210,245,.70);
+  --m-fg-faint: rgba(205,190,235,.52);
+  --m-accent: #a78bfa;
+  --m-accent-hover: #c4b5fd;
+  --m-accent-fg: #160e27;
+  --m-accent-rgb: 167,139,250;
+  --m-accent-soft: rgba(167,139,250,.16);
+  --m-accent-glow: 0 8px 26px rgba(139,92,246,.22);
+  --m-grad: linear-gradient(135deg,#7c3aed 0%,#a78bfa 55%,#c4b5fd 100%);
+  --m-success: #8bd5a7;
+  --m-success-soft: rgba(139,213,167,.13);
+  --m-font-brand: 'Unbounded','Geist',sans-serif;
+}
+body { background: #100e18; }
+.window { background:
+  radial-gradient(ellipse at 82% -18%, rgba(124,58,237,.14), transparent 46%),
+  var(--m-bg); }
+.titlebar { background: rgba(16,14,24,.92); }
+.tb-mark { background: var(--m-grad); box-shadow: 0 3px 14px rgba(139,92,246,.3); }
+.tb-name { letter-spacing: .12em; font-weight: 800; }
+.sidebar { background: rgba(25,22,37,.96); border: 1px solid rgba(190,160,255,.08); }
+.nav-item.active { background: rgba(167,139,250,.15); color: #c4b5fd; }
+.btn.primary, .btn.accent, .primary-btn { box-shadow: 0 5px 18px rgba(139,92,246,.18); }
+:where(button, [role=button], a):focus-visible { outline-color: #c4b5fd; }
+#boot { background: #100e18; }
